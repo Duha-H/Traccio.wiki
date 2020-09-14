@@ -1,7 +1,5 @@
 
-<a href="https://traccio.app" style="display: block; text-align: center;" alt="traccio logo">
-<img width="350px" src="./images/logo_traccio@2x.png"/>
-</a>
+<p align="center"><a href="https://traccio.app" style="display: block; text-align: center;" alt="traccio logo"><img width="350px" src="./images/logo_traccio@2x.png"/></a></p>
 
 <p align="center">It's job-search tracking, but better!</p><br><br>
 
