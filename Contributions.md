@@ -6,7 +6,7 @@ That being said, requests and feedback are more than welcome! Below is more insi
 
 # Feature Requests and Suggestions
 ### Before submitting a feature request/suggestion
-- Check out [*Traccio*'s roadmap](Roadmap.md), the feature might already be planned for a future release
+- Check out [*Traccio*'s roadmap](https://github.com/Duha-H/Traccio/wiki/Roadmap), the feature might already be planned for a future release
 - Try to search the repository's [open issues](https://github.com/Duha-H/Traccio/issues). If the request was made by someone else, upvote the issue!
 
 ### To submit a feature request/suggestion
@@ -22,7 +22,7 @@ If you've found your way to this wiki, but are not very familiar with Github/don
 
 # Bug Reporting
 ### Before reporting a bug
-- Check out [*Traccio*'s roadmap](Roadmap.md), I may already be aware of the bug and have a planned fix for a future release
+- Check out [*Traccio*'s roadmap](https://github.com/Duha-H/Traccio/wiki/Roadmap), I may already be aware of the bug and have a planned fix for a future release
 - Try to search the repository's [open issues](https://github.com/Duha-H/Traccio/issues). If the bug was already reported by someone else, upvote the issue!
 
 ### To submit a bug report

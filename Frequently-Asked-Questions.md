@@ -76,12 +76,12 @@ Sorry that you're experiencing that! You can email your support request to [supp
 <br>
 
 ## What should I do if I would like to report a bug in the application?
-Bugs are no fun. You can find more details about bug reporting [here](Contributions.md#bug-reporting).
+Bugs are no fun. You can find more details about bug reporting [here](https://github.com/Duha-H/Traccio/wiki/Contributions#bug-reporting).
 
 <br>
 
 ## I have a cool feature/functionality idea, how can I request that?
-Sick! You can find more details about submitting your idea/request [here](Contributions.md#feature-requests-and-suggestions).
+Sick! You can find more details about submitting your idea/request [here](https://github.com/Duha-H/Traccio/wiki/Contributions#feature-requests-and-suggestions).
 
 <br>
 

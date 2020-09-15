@@ -7,7 +7,7 @@ Wiki Home
 ===
 Hey there! This wiki is meant to provide a little bit of insight into the development of *Traccio*. It includes a tracked progress of features the app currently delivers, as well as others suggested/planned for the future.
 [I](https://github.com/Duha-H) started building *Traccio* out of necessity, and the plan is to continue to improve it with features that users need. <br>
-If you'd like to provide any feedback or contributions, [this is where](Contributions.md) you can find more information on how to do that.
+If you'd like to provide any feedback or contributions, [this is where](https://github.com/Duha-H/Traccio/wiki/Contributions) you can find more information on how to do that.
 <br>
 <br>
 
@@ -40,7 +40,7 @@ Traccio offers a number of job-search/application tracking features:
 <br>
 
 ## Implementation Details
-Details about *Traccio*'s implementation can be found [here](Implementation-Details.md).
+Details about *Traccio*'s implementation can be found [here](https://github.com/Duha-H/Traccio/wiki/Implementation-Details).
 <br>
 <br>
 
